@@ -33,7 +33,7 @@ jobs:
         run: mvn -B package
 
       - name: Build and push Docker image
-        uses: nais/docker-build-push@3e42fae6ac1ea2bd479af6e343f711cc0a47f6ef
+        uses: nais/docker-build-push@2cbd64fdee88210aa12d6e871b4672f036a55ee7
         id: docker-build-push
         with:
           team: pto # This is not app namespace but team which is admin in github
